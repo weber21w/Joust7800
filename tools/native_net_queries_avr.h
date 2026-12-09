@@ -1,0 +1,94 @@
+/* Private query ABI; joust_net.c checks these against the actual C layout. */
+#define JN_SERIAL_PENDING 39
+#define JN_SERIAL_LENGTH 40
+#define JN_RX_INPUT0 3
+#define JN_RX_INPUT1 4
+#define JN_STARTED 30
+#define JN_SUM1 45
+#define JN_SUM2 47
+#define JN_CURSOR 50
+#define JN_REQUEST_ARG3 45
+#define JN_SCORE_FLAGS 54
+#define JN_STATE_SIZE 57
+#define JN_STATUS 52
+#define JN_PREVIEW 55
+#define JN_ROOM 3
+#define JN_WAITING 2
+#define JN_BARRIER 4
+#define JN_RUN 7
+#define JN_STEP 8
+#define JN_NEXT 5
+#define JN_HASH 12
+#define JN_CHECK 9
+#define JN_OP_CHECK 18
+#define JN_ERROR 11
+#define JN_JOIN_COMMIT 17
+#define JN_STATUS_INPUT 25
+#define JN_NAME1 28
+#define JN_NAME_NEXT 30
+#define JN_SCORE_SEND 34
+#define JN_SCORE_QUEUE 35
+#define JN_SCORE_ONLY 8
+#define JN_CHAT_READ 39
+#define JN_CHAT_NEXT 39
+
+#define JN_REASON 53
+#define JN_INFO 18
+#define JN_FORMAT 19
+#define JN_STATUS_LOBBY 23
+#define JN_POLL 24
+#define JN_RETRY_INPUT 26
+#define JN_NAME0 27
+#define JN_SETUP_NEXT 29
+#define JN_UM_OK 128
+#define JN_UM_ERROR 16
+#define JN_STATUS_FAILED 10
+
+#define JN_WAIT 6
+#define JN_END 10
+#define JN_FINISH 13
+#define JN_FINISH_NEXT 14
+#define JN_OP_POLL 2
+#define JN_OP_EXCHANGE 3
+#define JN_OP_BARRIER 22
+#define JN_OP_END 23
+#define JN_OP_DISPLAY_NAME 30
+#define JN_OP_COMPACT_STATUS 31
+
+#define JN_UPLOAD 15
+#define JN_DOWNLOAD 16
+#define JN_OP_JOIN 26
+
+#define JN_STATUS_RUNNING 6
+
+#define JN_SCORE_CAPS 31
+#define JN_SCORE_OPEN 32
+#define JN_SCORE_IDLE 33
+#define JN_OP_SCORES 42
+#define JN_USCORE_VERSION 1
+#define JN_USCORE_PENDING 6
+#define JN_USCORE_OPEN_PART 64
+
+#define JN_SCORE_FETCH 36
+#define JN_SCORE_ROW_NEXT 38
+#define JN_USCORE_ERROR 4
+
+#define JN_STATUS_WAIT_INPUT 7
+
+#define JN_SCORE_ROW 37
+#define JN_USCORE_TOP 3
+#define JN_USCORE_READ 4
+
+#define JN_SERIAL_SINCE 32
+#define JN_SERIAL_PHASE 34
+#define JN_SERIAL_READY 35
+#define JN_UM_ENTRY 5
+#define JN_UM_READY 6
+#define JN_UM_FAULT 7
+#define JN_CONNECT 1
+#define JN_UM_REPLY 0xb1
+#define JN_UM_OOB 0x40
+#define JN_UM_JOINING 8
+#define JN_OP_SERVICE_INFO 12
+#define JN_USCORE_EMPTY 7
+#define JN_SCORE_QUERY 64
