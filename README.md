@@ -1,5 +1,14 @@
 # Joust 7800 gameplay port - v1 development (local build 171; published build 147)
 
+[Download the latest development ROM](https://github.com/weber21w/Joust7800/releases/download/latest/JOUST78.UZE)
+
+The download updates after each successful build of main. Copy only
+JOUST78.UZE to your SD card. The cartridge includes its audio and data.
+[Source commit and checksums](https://github.com/weber21w/Joust7800/releases/tag/latest)
+identify the current download. [Build status](https://github.com/weber21w/Joust7800/actions/workflows/latest-rom.yml)
+shows whether the newest commit has finished building. Both online players
+must use matching builds.
+
 For the Linux continuation, read [HANDOFF.md](HANDOFF.md).
 
 Build 147 was published November 5, 2026: [archived download](https://uzenet.us/downloads/joust-v1-development-build147/JOUST78.UZE)
